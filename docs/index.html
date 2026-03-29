@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador MultiDrive Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">MultiDrive <span>Pro</span></h1>
+            <nav class="nav">
+                <a href="#features">Recursos</a>
+                <a href="#about">Sobre</a>
+                <a href="https://github.com/helde/organizador_multidrive" class="btn-outline">Ver no GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h2>Organize seus arquivos repetidos em múltiplas nuvens</h2>
+                <p>Compare pastas entre Google Drive, OneDrive e seu PC local. Mantenha apenas os arquivos originais importantes e sincronize as diferenças com facilidade.</p>
+                <div class="cta-group">
+                    <a href="https://github.com/helde/organizador_multidrive/releases/latest" class="btn-primary">Baixar Agora</a>
+                    <a href="#features" class="btn-secondary">Saiba Mais</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h3 class="section-title">Principais Recursos</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="icon">☁️</div>
+                        <h4>Integração Multi-Nuvem</h4>
+                        <p>Conecte seu Google Drive e OneDrive via OAuth e analise todo o armazenamento diretamente da interface.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🔍</div>
+                        <h4>Busca de Duplicados</h4>
+                        <p>Encontre arquivos duplicados precisamente com algoritmos de hash MD5 para o armazenamento local e na nuvem.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🔄</div>
+                        <h4>Comparação de Fontes</h4>
+                        <p>Descubra arquivos que existem no PC local, mas não no Google Drive e vice-versa, e mantenha tudo sincronizado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h3>Como Funciona</h3>
+                    <p>O Organizador MultiDrive Pro foi desenvolvido em Python com uma interface gráfica moderna e fluida usando PySide6. Ele gera um `token_gdrive.json` após a primeira autenticação via OAuth, mantendo o processo produtivo e seguro.</p>
+                    <p>Todas as ações sensíveis são alertadas e organizadas em blocos visuais, minimizando a chance de detecções falso-positivas na organização de seus arquivos pesados ou importantes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Organizador MultiDrive Pro. Código aberto sob MIT License.</p>
+            <p>Criado para facilitar a vida nos backups complexos.</p>
+        </div>
+    </footer>
+</body>
+</html>
